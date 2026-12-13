@@ -1,369 +1,389 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nikhil Gundluru - projects</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <meta name="description" content="Portfolio of Nikhil Gundluru, AI/ML Engineer specializing in machine learning, NLP, RAG, and semantic search.">
+    <title>Nikhil Gundluru | AI/ML Engineer</title>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="Assets/style.css">
 </head>
 <body>
-    <nav>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#intro">Intro</a></li>
-            <li><a href="#interests">Interests</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <span class="mobile-name">Nikhil Gundluru</span>
-        <div class="burger">
-            <div class="line1"></div>
-            <div class="line2"></div>
-            <div class="line3"></div>
-        </div>
-    </nav>
+    <header class="site-header">
+        <a class="brand" href="#home" aria-label="Go to home">
+            <span class="brand-mark">NG</span>
+            <span>Nikhil Gundluru</span>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav-links" id="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+        <a class="header-cta" href="mailto:nikhilgundluru349@gmail.com">Let’s talk <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </header>
 
-    <section id="home">
-        <h2>Hi, I'm Nikhil.</h2>
-        <h2> a <span id="typing-text"></span></h2>
-        <p>Aspiring Data Scientist skilled in Python, SQL, and Power BI, passionate about solving real-world problems using data-driven insights.</p>
-        <hr>
-        <img src="Assets/images/mygib.png" alt="">
-        <div class="social-links">
-            <a href="https://www.linkedin.com/in/nikhil-gundluru/"><i class="fab fa-linkedin"></i></a>
-            <a href="https://twitter.com/NikhilGundluru"><i class="fab fa-twitter"></i></a>
-            <a href="https://github.com/ngundluru"><i class="fab fa-github"></i></a>
-        </div>
-    </section>
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span></span> TECHNICAL ASSOCIATE</p>
+                    <h1>AI/ML Engineer<br><span>Building AI<br>products.</span></h1>
+                    <p class="hero-intro">As a Technical Associate, I build AI-powered operations and LLM workflows. My goal is to ship reliable, end-to-end intelligent products that connect models, data, and people.</p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#projects">Explore my work <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                    <div class="hero-meta">
+                        <div><strong>2+</strong><span>Years experience</span></div>
+                        <div><strong>08</strong><span>Featured projects</span></div>
+                        <div><strong>RAG</strong><span>AI specialization</span></div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <figure class="hero-image-frame">
+                        <img src="Assets/images/my-photo.png" alt="Nikhil Gundluru - AI/ML Engineer">
+                        <figcaption><strong>Nikhil Gundluru</strong><span>AI/ML Engineer · Technical Associate</span></figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
 
-    <section id="intro">
-        <div class="whole">
-            <img src="Assets/images/my gib.jpg" alt="">
-            <div>
-                <h3>I'm a AI/ML Engineer working remotely from Bangalore, India.</h3>
-                <p>My journey into data science began at IIIT RK Valley, where I developed a strong interest in understanding how data can drive real-world decisions. I've consistently challenged myself to go beyond academics by exploring new concepts in AI, machine learning, and business analytics.<br> <br>My internship experience further fueled my passion, exposing me to practical applications and reinforcing my desire to build intelligent systems. I stay committed to continuous learning through courses, hands-on practice, and staying updated with industry trends. Moving forward, I aim to contribute to AI-driven innovations that solve impactful business problems and create value.</p>
+        <section class="ticker" aria-label="Core expertise">
+            <div class="ticker-track">
+                <span>Python</span><i></i><span>Machine Learning</span><i></i><span>NLP</span><i></i><span>RAG</span><i></i><span>Semantic Search</span><i></i><span>FastAPI</span><i></i><span>Power BI</span><i></i>
             </div>
-        </div>
-        <div class="timeline">
-            <div class="event event-right">
-                <div class="dot"></div>
-                <div class="content">
-                    <h3>B.tech in Computer Science and Engineering</h3>
-                    <p>IIIT RK Valley <b>2020 - 2024</b></p>
-                </div>
-            </div>
-            <div class="event event-left">
-                <div class="dot"></div>
-                <div class="content">
-                    <h3>Data Science Intern</h3>
-                    <p>Feynn Labs <b>Jul 2024 - Oct 2024</b></p>
-                </div>
-            </div>
-            <div class="event event-right">
-                <div class="dot"></div>
-                <div class="content">
-                    <h3>AI/ML Engineer Intern</h3>
-                    <p>Alden Global Value Advisors <b>Dec 2024 - Present</b></p>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="interests">
-        <h2>My Interests</h2>
-        <div class="cards">
-            <div class="card">
-                <img src="https://cdn-icons-png.flaticon.com/128/12489/12489798.png" alt="">
-                <h4>Data Science</h4>
-                <p>Passionate about extracting actionable insights from complex data to drive informed decision-making.</p>
+        <section class="section about" id="about">
+            <div class="section-heading">
+                <p class="section-kicker">01 / ABOUT</p>
+                <h2>Turning data into dependable <em>intelligence.</em></h2>
             </div>
-            <div class="card">
-                <img src="https://cdn-icons-png.flaticon.com/128/4616/4616790.png" alt="">
-                <h4>Artificial Intelligence</h4>
-                <p>Fascinated by building intelligent systems that mimic human thinking and solve real-world problems.</p>
+            <div class="about-grid">
+                <div class="about-lead">
+                    <p>I build and deploy machine learning and LLM-powered applications with a focus on useful, reliable outcomes. My work spans data preprocessing, feature engineering, model training and validation, Retrieval-Augmented Generation, semantic search, and end-to-end AI systems.</p>
+                    <p>Based in Bangalore, India, I enjoy bridging research and production through practical Python solutions and scalable APIs.</p>
+                    <a class="text-link" href="#experience">View professional experience <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+                <div class="skills-panel">
+                    <div class="skills-panel-heading"><span>Technical toolkit</span><strong>01</strong></div>
+                    <div class="skill-cloud">
+                        <span>Python</span><span>SQL</span><span>JavaScript</span><span>Scikit-learn</span><span>TensorFlow</span>
+                        <span>NLP</span><span>RAG</span><span>Embeddings</span><span>Semantic Search</span><span>Pandas</span>
+                        <span>NumPy</span><span>FastAPI</span><span>Flask</span><span>Node.js</span><span>MySQL</span><span>Power BI</span>
+                    </div>
+                </div>
             </div>
-            <div class="card">
-                <img src="https://cdn-icons-png.flaticon.com/128/9716/9716596.png" alt="">
-                <h4>Machine Learning</h4>
-                <p>Continuously exploring algorithms that enable systems to learn from data and improve over time.</p>
-            </div>
-            <div class="card">
-                <img src="https://cdn-icons-png.flaticon.com/128/16921/16921785.png" alt="">
-                <h4>Generative AI</h4>
-                <p>Enthusiastic about building models that create text, images, and ideas, blending creativity with automation.</p>
-            </div>
-            <div class="card">
-                <img src="https://cdn-icons-png.flaticon.com/128/6361/6361033.png" alt="">
-                <h4>Deep Learning</h4>
-                <p>Engaged in leveraging neural networks to handle complex tasks like image and speech recognition.</p>
-            </div>
-            <div class="card">
-                <img src="https://cdn-icons-png.flaticon.com/128/5760/5760802.png" alt="">
-                <h4>Computer Vision</h4>
-                <p>Interested in enabling machines to interpret and understand visual information with precision.</p>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="projects">
-      <div class="projects-header">
-        <h2>PROJECTS</h2>
-        <p>A glimpse into my work</p>
-      </div>  
-      <div class="projects-container">
-        <h3>Machine Learning</h3>
-        <div class="projects">
-          <div class="projects-carousel">
-            <div class="projects-track">
-              <div class="project-card zoom" data-popup="ev-market">
-                <img src="Assets/images/ev market.jpeg" alt="">
-                <div class="card-text">
-                  <h4>EV Market Analysis</h4>
+        <section class="section experience" id="experience">
+            <div class="section-heading split-heading">
+                <div><p class="section-kicker">02 / EXPERIENCE</p><h2>Where I’ve made an impact.</h2></div>
+                <p>Building production-facing AI systems and data workflows.</p>
+            </div>
+            <article class="experience-card">
+                <div class="experience-rail"><span>2025 — NOW</span><i></i></div>
+                <div class="experience-content">
+                    <div class="experience-title">
+                        <div><p>Alden Global Value Advisors</p><h3>Technical Associate</h3></div>
+                        <time datetime="2025-06">June 2025 – Present</time>
+                    </div>
+                    <ul>
+                        <li>Built a full-stack operations platform connecting front-end pages, backend services, databases, and Model Context Protocol (MCP) servers.</li>
+                        <li>Integrated customer, partner, and staff workflows across the front end, backend server, and database.</li>
+                        <li>Developed staff and attendance management flows for internal workforce operations.</li>
+                        <li>Implemented equipment assignment and removal workflows alongside product operations features.</li>
+                        <li>Created operational mini-dashboards with CSV exports and automated scheduling and onboarding workflows using Python and SQL.</li>
+                    </ul>
+                    <div class="tech-row"><span>Python</span><span>JavaScript</span><span>MCP</span><span>Backend APIs</span><span>MySQL</span><span>CSV Exports</span></div>
                 </div>
-              </div>
-              <div class="project-card zoom" data-popup="ev-dashboard">
-                <img src="Assets/images/Gemini_Generated_Image_n3fu4gn3fu4gn3fu.jpeg" alt="">
-                <div class="card-text">
-                  <h4>EV Analysis Dashboard</h4>
+            </article>
+            <article class="experience-card internship-card">
+                <div class="experience-rail"><span>2024 — 2025</span><i></i></div>
+                <div class="experience-content">
+                    <div class="experience-title">
+                        <div><p>Alden Global Value Advisors</p><h3>Intern</h3></div>
+                        <time datetime="2024-12">Dec 2024 – June 2025</time>
+                    </div>
+                    <ul>
+                        <li>Built semantic-search workflows using embeddings and similarity retrieval to surface relevant information across company data.</li>
+                        <li>Prototyped GPT-powered retrieval workflows that generate context-aware responses from relevant information.</li>
+                        <li>Refined embedding-based matching with feature engineering and retrieval-pipeline improvements.</li>
+                    </ul>
+                    <p class="experience-note">Converted to full-time as a Technical Associate in June 2025.</p>
                 </div>
-              </div>
-              <div class="project-card zoom" data-popup="fraud-detection">
-                <img src="Assets/images/Gemini_Generated_Image_9vs0ky9vs0ky9vs0.jpeg" alt="">
-                <div class="card-text">
-                  <h4>Fraud Detection</h4>
+            </article>
+            <article class="experience-card internship-card">
+                <div class="experience-rail"><span>2024</span><i></i></div>
+                <div class="experience-content">
+                    <div class="experience-title">
+                        <div><p>Feynn Labs</p><h3>Data Science Intern</h3></div>
+                        <time datetime="2024-07">Jul 2024 – Oct 2024</time>
+                    </div>
+                    <p class="experience-note">Data science internship completed before joining Alden Global Value Advisors.</p>
                 </div>
-              </div>
-              <div class="project-card zoom" data-popup="twitter-sentiment">
-                <img src="Assets/images/Gemini_Generated_Image_lrr78glrr78glrr7.jpeg" alt="">
-                <div class="card-text">
-                  <h4>Sentiment Analysis</h4>
-                </div>
-              </div>
-              <div class="project-card zoom" data-popup="inventory-management">
-                <img src="Assets/images/inventory management.png" alt="">
-                <div class="card-text">
-                  <h4>Inventory Management</h4>
-                </div>
-              </div>
-              <div class="project-card zoom" data-popup="house-price">
-                <img src="Assets/images/house price prediction.png" alt="">
-                <div class="card-text">
-                  <h4>House Price Prediction</h4>
-                </div>
-              </div>
-              <div class="project-card zoom" data-popup="zomato-analysis">
-                <img src="Assets/images/Gemini_Generated_Image_1oec481oec481oec.jpeg" alt="">
-                <div class="card-text">
-                  <h4>Zomato Analysis</h4>
-                </div>
-              </div>
-            </div>
-            <div class="carousel-dots"></div>
-          </div>
-        </div>
-        <div class="popup" id="ev-market">
-          <div class="popup-content">
-            <span class="close-btn"><i class="fa fa-close"></i></span>
-            <h2>EV Market Analysis</h2>
-            <div class="popup-flex">
-              <div class="popup-flex-left">
-                <h4>Project <b>Description</b></h4>
-                <p>This project focuses on analyzing the growth and adoption trends of Electric Vehicles (EVs) across different Indian states. Through in-depth Exploratory Data Analysis (EDA), visualizations, and time series forecasting, the study uncovers regional adoption patterns, evaluates infrastructure readiness, and predicts future EV growth. <br><br> It also maps EV manufacturers across states to understand market dynamics. The analysis aids in identifying key regions for EV expansion and provides actionable insights for policymakers and manufacturers.</p>
-                <h4>Project <b>Details</b></h4>
-                <ul>
-                  <li><i class="fas fa-caret-right left-10"></i><span>Model:</span> ARIMA</li>
-                  <li><i class="fas fa-caret-right left-10"></i><span>Skills:</span> <a href="">Python</a> <a>Pandas</a> <a>Matplotlib</a> <a>Seaborn</a> <a>Plotly</a> <a>NumPy</a> <a>Statsmodels</a> </li>
-                </ul>
-                <h4>Insights</h4>
-                <p>Regional disparities in EV adoption were revealed, with certain states leading. Growth is trending upwards, especially in recent years. Charging station distribution correlates with EV adoption. The ARIMA model provided reliable future projections for EV adoption and market expansion.</p>
-                <h4>Project <b style="margin-right: 1rem;">URL :</b> <a href="https://github.com/Nikhil2349/EV-Market-Segmentation">GitHub</a></h4>
-              </div>
-              <div class="popup-flex-right">
-                <img src="Assets/images/Gemini_Generated_Image_nqz0xznqz0xznqz0.png" alt="">
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="popup" id="ev-dashboard">
-          <div class="popup-content">
-            <span class="close-btn"><i class="fa fa-close"></i></span>
-            <h2>EV Analysis Dashboard</h2>
-            <div class="popup-flex">
-              <div class="popup-flex-left">
-                <h4>Project <b>Description</b></h4>
-                <p>This project presents an interactive Power BI dashboard for analyzing the Indian Electric Vehicle (EV) market. The dashboard integrates multi-source datasets to visualize the state-wise distribution of EVs, yearly adoption trends, charging infrastructure, and manufacturer presence. <br><br> It enables stakeholders to gain actionable insights into EV market dynamics, regional performance, and infrastructure readiness, supporting data-driven decisions for government bodies, manufacturers, and investors.</p>
-                <h4>Project <b>Details</b></h4>
-                <ul>
-                  <li><i class="fas fa-caret-right left-10"></i><span>Model:</span> Power BI</li>
-                  <li><i class="fas fa-caret-right left-10"></i><span>Skills:</span> <a href="">Power BI</a> <a>Microsoft Excel</a> <a>Power Query</a> <a>DAX</a> </li>
-                </ul>
-                <h4>Insights</h4>
-                <p>Top EV-adopting states identified based on vehicle and infrastructure metrics. Disparity in charging station distribution across states. Clear dominance of two-wheelers and three-wheelers in the EV category. States with more EV manufacturers show higher adoption rates. Identified low-adoption regions that present future opportunities for expansion and investment.</p>
-                <h4>Project <b style="margin-right: 1rem;">URL :</b> <a href="">Dashboard</a></h4>
-              </div>
-              <div class="popup-flex-right">
-                <img src="Assets/images/Gemini_Generated_Image_tkvqvvtkvqvvtkvq.png" alt="">
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="popup" id="twitter-sentiment">
-          <div class="popup-content">
-            <span class="close-btn"><i class="fa fa-close"></i></span>
-            <h2>Twitter Sentiment Analysis</h2>
-            <div class="popup-flex">
-              <div class="popup-flex-left">
-                <h4>Project <b>Description</b></h4>
-                <p>This project performs sentiment analysis on real-time Twitter data related to the Indian Premier League (IPL) to classify public opinion into Positive, Negative, or Neutral categories. By combining Natural Language Processing (NLP) with machine learning models, the analysis reveals fan perceptions of IPL teams, players, and events. The study also includes geographic and temporal sentiment trends, offering a comprehensive view of audience engagement during the tournament.</p>
-                <h4>Project <b>Details</b></h4>
-                <ul>
-                  <li><i class="fas fa-caret-right left-10"></i><span>Model:</span> Logistic Regression , Random Forest , Navie Bayes</li>
-                  <li><i class="fas fa-caret-right left-10"></i><span>Skills:</span> <a href="">Python</a> <a>Twikit</a> <a>Matplotlib</a> <a>Text Blob</a> <a>NLP</a> <a>Tokenization</a> </li>
-                </ul>
-                <h4>Insights</h4>
-                <p>Random Forest achieved the highest overall accuracy.Logistic Regression delivered the best cross-validation performance.WordClouds and visualizations highlighted frequent IPL-related topics and emotions.Sentiment varied geographically and temporally, indicating peak engagement during matches.Tweets with positive sentiment received more likes on average.</p>
-                <h4>Project <b style="margin-right: 1rem;">URL :</b> <a href="https://github.com/Nikhil2349/Twitter-Sentiment-Analysis">GitHub</a></h4>
-              </div>
-              <div class="popup-flex-right">
-                <img src="Assets/images/Gemini_Generated_Image_kutwmwkutwmwkutw.png" alt="">
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="popup" id="fraud-detection">
-          <div class="popup-content">
-            <span class="close-btn"><i class="fa fa-close"></i></span>
-            <h2> Credit Card Fraud Detection</h2>
-            <div class="popup-flex">
-              <div class="popup-flex-left">
-                <h4>Project <b>Description</b></h4>
-                <p>This project aims to build a robust and accurate machine learning solution to detect fraudulent credit card transactions. By analyzing transaction patterns and classifying transactions as either fraudulent (1) or normal (0), the project addresses real-world financial fraud prevention challenges. <br><br>It uses anonymized data and explores key behavioral patterns to improve fraud detection accuracy.</p>
-                <h4>Project <b>Details</b></h4>
-                <ul>
-                  <li><i class="fas fa-caret-right left-10"></i><span>Model:</span> Logistic Regression , Random Forest , XG Boost </li>
-                  <li><i class="fas fa-caret-right left-10"></i><span>Skills:</span> <a href="">Python</a> <a>Pandas</a> <a>Matplotlib</a> <a>Seaborn</a> <a>Confusion Matrix</a> <a>XG Boost</a> </li>
-                </ul>
-                <h4>Insights</h4>
-                <p>XGBoost significantly outperformed Logistic Regression and Random Forest in fraud detection precision. High recall ensured minimal missed fraudulent transactions. Visualizations clearly conveyed fraud patterns and model performance metrics.</p>
-                <h4>Project <b style="margin-right: 1rem;">URL :</b> <a href="https://github.com/Nikhil2349/Credit-Card-Fraud-Dtetection">GitHub</a></h4>
-              </div>
-              <div class="popup-flex-right">
-                <img src="Assets/images/Gemini_Generated_Image_r3nyppr3nyppr3ny.png" alt="">
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="popup" id="inventory-management">
-          <div class="popup-content">
-            <span class="close-btn"><i class="fa fa-close"></i></span>
-            <h2> Inventory Management System</h2>
-            <div class="popup-flex">
-              <div class="popup-flex-left">
-                <h4>Project <b>Description</b></h4>
-                <p>This project focuses on enhancing inventory planning and supply chain efficiency by analyzing retail transactional sales data to forecast future inventory needs. Using time series forecasting and machine learning models, it identifies seasonal trends, high-demand products, and optimal stock levels to minimize overstock and stockouts.</p>
-                <h4>Project <b>Details</b></h4>
-                <ul>
-                  <li><i class="fas fa-caret-right left-10"></i><span>Model:</span> ARIMA , LSTM , Time Series </li>
-                  <li><i class="fas fa-caret-right left-10"></i><span>Skills:</span> <a href="">Python</a> <a>Time Series</a> <a>scikit-learn</a> <a>Matplotlib</a> <a>LSTM</a> <a>Forecasting</a></li>
-                </ul>
-                <h4>Insights</h4>
-                <p>LSTM and ARIMA models provided accurate forecasts of product demand. Detected peak demand in the fall season, especially for electronics and apparel. Enabled proactive inventory management, reducing risks of overstocking or running out of stock. Supported data-driven inventory optimization strategies for retail businesses.</p>
-                <h4>Project <b style="margin-right: 1rem;">URL :</b> <a href="https://github.com/Nikhil2349/Inventory-management-analysis">GitHub</a></h4>
-              </div>
-              <div class="popup-flex-right">
-                <img src="Assets/images/Gemini_Generated_Image_8hp7jm8hp7jm8hp7.png" alt="">
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="popup" id="house-price">
-          <div class="popup-content">
-            <span class="close-btn"><i class="fa fa-close"></i></span>
-            <h2> House Price Prediction</h2>
-            <div class="popup-flex">
-              <div class="popup-flex-left">
-                <h4>Project <b>Description</b></h4>
-                <p>Built an end-to-end machine learning system to predict property prices in Bengaluru based on user inputs such as location, size, and configuration. The solution includes data cleaning, feature engineering, model training, evaluation, and web deployment, bridging the gap between ML algorithms and real-world usability for homebuyers, investors, and real estate agents.</p>
-                <h4>Project <b>Details</b></h4>
-                <ul>
-                  <li><i class="fas fa-caret-right left-10"></i><span>Model:</span> Linear Regression , Ridge Regression , GridSearchCV </li>
-                  <li><i class="fas fa-caret-right left-10"></i><span>Skills:</span> <a href="">Python</a> <a>scikit-learn</a> <a>Matplotlib</a> <a>Confusion Matrix</a></li>
-                </ul>
-                <h4>Insights</h4>
-                <p>Empowers real estate buyers/sellers with accurate, data-driven price estimates. Helps developers and agents benchmark pricing in competitive markets. Reduces negotiation cycles and price uncertainty. Can be scaled to other cities or embedded into larger real estate platforms.</p>
-                <h4>Project <b style="margin-right: 1rem;">URL :</b> <a href="https://github.com/Nikhil2349/House-Price-Prediction">GitHub</a></h4>
-              </div>
-              <div class="popup-flex-right">
-                <img src="Assets/images/Gemini_Generated_Image_kn2lm8kn2lm8kn2l.png" alt="">
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="popup" id="zomato-analysis">
-          <div class="popup-content">
-            <span class="close-btn"><i class="fa fa-close"></i></span>
-            <h2> Zomato Sales Analysis</h2>
-            <div class="popup-flex">
-              <div class="popup-flex-left">
-                <h4>Project <b>Description</b></h4>
-                <p>Developed an interactive Power BI dashboard to analyze and visualize Zomato’s sales performance across multiple dimensions. The objective was to provide business stakeholders with actionable insights into customer behavior, sales trends, and restaurant performance, enabling data-driven decisions to optimize marketing, operations, and menu strategies.</p>
-                <h4>Project <b>Details</b></h4>
-                <ul>
-                  <li><i class="fas fa-caret-right left-10"></i><span>Model:</span> Power BI </li>
-                  <li><i class="fas fa-caret-right left-10"></i><span>Skills:</span> <a>Power BI</a> <a>Microsoft Excel</a> <a>Power Query</a> <a>DAX</a></li>
-                </ul>
-                <h4>Insights</h4>
-                <p>Sales Trend Analysis: Identified monthly and seasonal fluctuations in orders and revenue.Top Restaurants & Dishes: Highlighted best-performing outlets and popular food items.Geographic Insights: Visualized sales distribution across cities and delivery zones. <br><br>Customer Segmentation: Analyzed repeat vs. new customers, high-value segments, and purchase frequency.Order Metrics: Tracked KPIs like average order value, conversion rate, and delivery time.</p>
-                <h4>Project <b style="margin-right: 1rem;">URL :</b> <a href="">Dashboard</a></h4>
-              </div>
-              <div class="popup-flex-right">
-                <img src="Assets/images/Gemini_Generated_Image_2fl6ez2fl6ez2fl6.jpeg" alt="">
-              </div>
-            </div>
-          </div>
-        </div>
+            </article>
+        </section>
 
-      </div>
-    </section>
-    
-
-    <section id="contact">
-        <div class="contact">
-            <img src="Assets/images/tech-startup-founder-recruiter-design_1297153-29623-removebg-preview.png" alt="">
-            <div class="social">
-                <div>
-                    <i class="fa fa-user" aria-hidden="true"></i>
-                    <h2 style="margin: 0 0 0 10px;">Nikhil Gundluru</h2>
-                </div>
-                <hr>
-                <p>Want to say hi? I’m just a click away ✨</p>
-                <div>
-                    <a href="https://www.linkedin.com/in/nikhil-gundluru-0b2554206/" target="_blank">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="https://x.com/NikhilGundluru" target="_blank">
-                        <i class="fab fa-twitter"></i>
-                    </a>
-                    <a href="https://github.com/Nikhil2349" target="_blank">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="mailto:nikhilgundluru3@gmail.com" target="_blank">
-                        <i class="fa fa-envelope" aria-hidden="true"></i>
-                    </a>
-
-                    <a href="https://www.instagram.com/nikhil._._.g/" target="_blank">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-
-                </div>   
+        <section class="section projects" id="projects">
+            <div class="section-heading split-heading">
+                <div><p class="section-kicker">03 / SELECTED WORK</p><h2>Projects with purpose.</h2></div>
+                <p>Machine learning, NLP, analytics, and intelligent applications.</p>
             </div>
-        </div>
-        <p style=" margin-top: 5rem;font-size: 16px;font-family: 'Space Mono', monospace;color: white;text-align: center;">© 2025 Nikhil Gundluru. All rights reserved.</p>
-    </section>
 
+            <article class="featured-project">
+                <div class="featured-copy">
+                    <p class="project-number">FEATURED / 01</p>
+                    <h3>Intelligent Document Q&amp;A System</h3>
+                    <p>A RAG-based AI assistant supporting document ingestion, semantic retrieval, grounded Q&amp;A, summarization, and LLM content generation.</p>
+                    <div class="featured-tech"><span>Python</span><span>FastAPI</span><span>LangChain</span><span>RAG</span><span>ChromaDB</span></div>
+                    <button class="project-action project-action-secondary project-details-button" type="button" aria-expanded="false" aria-controls="project-details-featured" data-details="document-qa-details">Details</button>
+                </div>
+                <div class="featured-interface">
+                    <div class="interface-bar"><div><i></i><i></i><i></i></div><span>Document Assistant</span></div>
+                    <div class="interface-body">
+                        <div class="document-icon"><i class="fa-regular fa-file-lines" aria-hidden="true"></i></div>
+                        <div class="chat-line"><span></span><p>Find the key findings across the uploaded documents.</p></div>
+                        <div class="chat-answer"><i class="fa-solid fa-sparkles" aria-hidden="true"></i><p>Analyzing relevant passages and generating a grounded answer...</p></div>
+                    </div>
+                </div>
+                <template id="document-qa-details">
+                    <div class="project-detail-panel">
+                        <div class="project-detail-block">
+                            <h4>Description</h4>
+                            <p>A document assistant that extracts and chunks uploaded files, retrieves relevant passages using embeddings and similarity search, and generates grounded answers, summaries, and LLM content.</p>
+                        </div>
+                        <div class="project-detail-block">
+                            <h4>Models &amp; stack</h4>
+                            <p>LLMs, embeddings, RAG, ChromaDB, LangChain, Python, FastAPI, PyMuPDF, and REST APIs.</p>
+                        </div>
+                        <div class="project-detail-block">
+                            <h4>Workflow</h4>
+                            <ul>
+                                <li>Document ingestion, text extraction, and chunking</li>
+                                <li>Embedding generation and vector retrieval</li>
+                                <li>Context-aware Q&amp;A and summarization through an LLM</li>
+                            </ul>
+                        </div>
+                        <div class="project-detail-block">
+                            <h4>Client integration</h4>
+                            <p>FastAPI endpoints connect the document workflow to a JavaScript client.</p>
+                        </div>
+                    </div>
+                </template>
+            </article>
 
+            <div class="project-details-display featured-details-display" id="project-details-featured" role="region" aria-label="Intelligent Document Q&A project details" hidden></div>
+
+            <div class="project-grid">
+                <div class="project-row">
+                <article class="project-card">
+                    <div class="project-preview preview-blue"><img src="Assets/images/ev market.jpeg" alt="EV Market Analysis preview"></div>
+                    <div class="project-info">
+                        <p>Machine Learning / 2024</p><h3>EV Market Analysis</h3><p>Growth and adoption trends, regional readiness, and future EV projections using EDA and ARIMA.</p>
+                        <div class="project-actions">
+                            <a class="project-action project-action-primary" href="https://github.com/Nikhil2349/EV-Market-Segmentation" target="_blank" rel="noopener noreferrer">Open project <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                            <button class="project-action project-action-secondary project-details-button" type="button" aria-expanded="false" aria-controls="project-details-row-1" data-details="ev-market-details">Details</button>
+                        </div>
+                    </div>
+                    <template id="ev-market-details">
+                        <div class="project-detail-panel">
+                            <div class="project-detail-block"><h4>Description</h4><p>Analyzes electric-vehicle growth and adoption across Indian states, maps manufacturers, evaluates infrastructure readiness, and forecasts future adoption.</p></div>
+                            <div class="project-detail-block"><h4>Model</h4><p>ARIMA time-series forecasting.</p></div>
+                            <div class="project-detail-block"><h4>Skills</h4><p>Python, Pandas, NumPy, Matplotlib, Seaborn, Plotly, and Statsmodels.</p></div>
+                            <div class="project-detail-block"><h4>Insights</h4><ul><li>EV adoption varies substantially by state.</li><li>Adoption trends have increased in recent years.</li><li>Charging-station distribution provides context for regional adoption.</li></ul></div>
+                            <a class="project-detail-link" href="https://github.com/Nikhil2349/EV-Market-Segmentation" target="_blank" rel="noopener noreferrer">GitHub project <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </div>
+                    </template>
+                </article>
+                <article class="project-card">
+                    <div class="project-preview"><img src="Assets/images/Gemini_Generated_Image_n3fu4gn3fu4gn3fu.jpeg" alt="EV Analysis Dashboard preview"></div>
+                    <div class="project-info">
+                        <p>Power BI / 2024</p><h3>EV Analysis Dashboard</h3><p>Interactive state-wise EV adoption, infrastructure, and manufacturer analysis.</p>
+                        <div class="project-actions">
+                            <a class="project-action project-action-primary" href="Assets/images/Gemini_Generated_Image_n3fu4gn3fu4gn3fu.jpeg" target="_blank" rel="noopener noreferrer">Preview dashboard <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                            <button class="project-action project-action-secondary project-details-button" type="button" aria-expanded="false" aria-controls="project-details-row-1" data-details="ev-dashboard-details">Details</button>
+                        </div>
+                    </div>
+                    <template id="ev-dashboard-details">
+                        <div class="project-detail-panel">
+                            <div class="project-detail-block"><h4>Description</h4><p>Interactive dashboard exploring state-wise EV distribution, adoption trends, charging infrastructure, and manufacturer presence.</p></div>
+                            <div class="project-detail-block"><h4>Platform</h4><p>Power BI.</p></div>
+                            <div class="project-detail-block"><h4>Skills</h4><p>Power BI, Microsoft Excel, Power Query, and DAX.</p></div>
+                            <div class="project-detail-block"><h4>Insights</h4><ul><li>Compared EV adoption and charging infrastructure across states.</li><li>Highlighted two- and three-wheelers in the vehicle mix.</li><li>Identified lower-adoption regions for further exploration.</li></ul></div>
+                            <a class="project-detail-link" href="Assets/images/Gemini_Generated_Image_n3fu4gn3fu4gn3fu.jpeg" target="_blank" rel="noopener noreferrer">Open dashboard preview <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </div>
+                    </template>
+                </article>
+                    <div class="project-details-display" id="project-details-row-1" role="region" aria-label="Project details" hidden></div>
+                </div>
+                <div class="project-row">
+                <article class="project-card">
+                    <div class="project-preview preview-yellow"><img src="Assets/images/Gemini_Generated_Image_9vs0ky9vs0ky9vs0.jpeg" alt="Credit Card Fraud Detection preview"></div>
+                    <div class="project-info">
+                        <p>Classification / 2024</p><h3>Credit Card Fraud Detection</h3><p>Machine learning models to detect fraudulent transactions with high precision and recall.</p>
+                        <div class="project-actions">
+                            <a class="project-action project-action-primary" href="https://github.com/Nikhil2349/Credit-Card-Fraud-Dtetection" target="_blank" rel="noopener noreferrer">Open project <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                            <button class="project-action project-action-secondary project-details-button" type="button" aria-expanded="false" aria-controls="project-details-row-2" data-details="fraud-details">Details</button>
+                        </div>
+                    </div>
+                    <template id="fraud-details">
+                        <div class="project-detail-panel">
+                            <div class="project-detail-block"><h4>Description</h4><p>Classifies anonymized credit-card transactions as fraudulent or normal and analyzes transaction patterns for fraud-prevention use cases.</p></div>
+                            <div class="project-detail-block"><h4>Models</h4><p>Logistic Regression, Random Forest, and XGBoost.</p></div>
+                            <div class="project-detail-block"><h4>Skills</h4><p>Python, Pandas, Matplotlib, Seaborn, confusion-matrix analysis, and XGBoost.</p></div>
+                            <div class="project-detail-block"><h4>Insights</h4><ul><li>Compared precision and recall across classifiers.</li><li>Used visual analysis to communicate fraud patterns and model performance.</li><li>Prioritized detecting fraudulent cases while limiting missed fraud.</li></ul></div>
+                            <a class="project-detail-link" href="https://github.com/Nikhil2349/Credit-Card-Fraud-Dtetection" target="_blank" rel="noopener noreferrer">GitHub project <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </div>
+                    </template>
+                </article>
+                <article class="project-card">
+                    <div class="project-preview"><img src="Assets/images/Gemini_Generated_Image_lrr78glrr78glrr7.jpeg" alt="Twitter Sentiment Analysis preview"></div>
+                    <div class="project-info">
+                        <p>NLP / 2024</p><h3>Twitter Sentiment Analysis</h3><p>IPL audience sentiment classification using NLP and multiple machine learning models.</p>
+                        <div class="project-actions">
+                            <a class="project-action project-action-primary" href="https://github.com/Nikhil2349/Twitter-Sentiment-Analysis" target="_blank" rel="noopener noreferrer">Open project <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                            <button class="project-action project-action-secondary project-details-button" type="button" aria-expanded="false" aria-controls="project-details-row-2" data-details="sentiment-details">Details</button>
+                        </div>
+                    </div>
+                    <template id="sentiment-details">
+                        <div class="project-detail-panel">
+                            <div class="project-detail-block"><h4>Description</h4><p>Classifies IPL-related Twitter posts as positive, negative, or neutral and explores audience sentiment across topics, locations, and time.</p></div>
+                            <div class="project-detail-block"><h4>Models</h4><p>Logistic Regression, Random Forest, and Naive Bayes.</p></div>
+                            <div class="project-detail-block"><h4>Skills</h4><p>Python, Twikit, TextBlob, NLP, tokenization, and Matplotlib.</p></div>
+                            <div class="project-detail-block"><h4>Insights</h4><ul><li>Random Forest had the strongest overall accuracy; Logistic Regression led in cross-validation.</li><li>Sentiment changed geographically and over time, with engagement around matches.</li><li>Positive tweets received more likes on average.</li></ul></div>
+                            <a class="project-detail-link" href="https://github.com/Nikhil2349/Twitter-Sentiment-Analysis" target="_blank" rel="noopener noreferrer">GitHub project <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </div>
+                    </template>
+                </article>
+                    <div class="project-details-display" id="project-details-row-2" role="region" aria-label="Project details" hidden></div>
+                </div>
+                <div class="project-row">
+                <article class="project-card">
+                    <div class="project-preview preview-blue"><img src="Assets/images/inventory management.png" alt="Inventory Management preview"></div>
+                    <div class="project-info">
+                        <p>Forecasting / 2024</p><h3>Inventory Management</h3><p>ARIMA and LSTM demand forecasting to reduce stockouts and overstock risk.</p>
+                        <div class="project-actions">
+                            <a class="project-action project-action-primary" href="https://github.com/Nikhil2349/Inventory-management-analysis" target="_blank" rel="noopener noreferrer">Open project <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                            <button class="project-action project-action-secondary project-details-button" type="button" aria-expanded="false" aria-controls="project-details-row-3" data-details="inventory-details">Details</button>
+                        </div>
+                    </div>
+                    <template id="inventory-details">
+                        <div class="project-detail-panel">
+                            <div class="project-detail-block"><h4>Description</h4><p>Uses retail sales history to forecast demand, identify seasonal trends, and inform inventory planning.</p></div>
+                            <div class="project-detail-block"><h4>Models</h4><p>ARIMA and LSTM time-series models.</p></div>
+                            <div class="project-detail-block"><h4>Skills</h4><p>Python, time series, scikit-learn, Matplotlib, LSTM, and forecasting.</p></div>
+                            <div class="project-detail-block"><h4>Insights</h4><ul><li>Forecasts supported proactive inventory planning.</li><li>Demand peaks appeared in fall for electronics and apparel.</li><li>Seasonal patterns can inform stock levels and help manage overstock and stockout risk.</li></ul></div>
+                            <a class="project-detail-link" href="https://github.com/Nikhil2349/Inventory-management-analysis" target="_blank" rel="noopener noreferrer">GitHub project <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </div>
+                    </template>
+                </article>
+                <article class="project-card">
+                    <div class="project-preview"><img src="Assets/images/house price prediction.png" alt="House Price Prediction preview"></div>
+                    <div class="project-info">
+                        <p>Regression / 2024</p><h3>House Price Prediction</h3><p>End-to-end Bengaluru property price prediction system using regression and grid search.</p>
+                        <div class="project-actions">
+                            <a class="project-action project-action-primary" href="https://github.com/Nikhil2349/House-Price-Prediction" target="_blank" rel="noopener noreferrer">Open project <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                            <button class="project-action project-action-secondary project-details-button" type="button" aria-expanded="false" aria-controls="project-details-row-3" data-details="house-price-details">Details</button>
+                        </div>
+                    </div>
+                    <template id="house-price-details">
+                        <div class="project-detail-panel">
+                            <div class="project-detail-block"><h4>Description</h4><p>Predicts Bengaluru property prices from inputs such as location, size, and configuration, from data preparation through model evaluation and web deployment.</p></div>
+                            <div class="project-detail-block"><h4>Models</h4><p>Linear Regression, Ridge Regression, and GridSearchCV.</p></div>
+                            <div class="project-detail-block"><h4>Skills</h4><p>Python, scikit-learn, Matplotlib, feature engineering, and model evaluation.</p></div>
+                            <div class="project-detail-block"><h4>Insights</h4><ul><li>Provides data-driven price estimates for buyers, sellers, and agents.</li><li>Supports price comparison in a competitive property market.</li><li>The approach can be adapted to other cities.</li></ul></div>
+                            <a class="project-detail-link" href="https://github.com/Nikhil2349/House-Price-Prediction" target="_blank" rel="noopener noreferrer">GitHub project <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </div>
+                    </template>
+                </article>
+                    <div class="project-details-display" id="project-details-row-3" role="region" aria-label="Project details" hidden></div>
+                </div>
+                <div class="project-row">
+                <article class="project-card">
+                    <div class="project-preview"><img src="Assets/images/Gemini_Generated_Image_1oec481oec481oec.jpeg" alt="Zomato Sales Analysis preview"></div>
+                    <div class="project-info">
+                        <p>Power BI / 2024</p><h3>Zomato Sales Analysis</h3><p>Customer behavior, restaurant performance, sales trends, and geographic insights for data-driven operations.</p>
+                        <div class="project-actions">
+                            <a class="project-action project-action-primary" href="Assets/images/Gemini_Generated_Image_1oec481oec481oec.jpeg" target="_blank" rel="noopener noreferrer">Preview dashboard <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                            <button class="project-action project-action-secondary project-details-button" type="button" aria-expanded="false" aria-controls="project-details-row-4" data-details="zomato-details">Details</button>
+                        </div>
+                    </div>
+                    <template id="zomato-details">
+                        <div class="project-detail-panel">
+                            <div class="project-detail-block"><h4>Description</h4><p>Interactive dashboard analyzing Zomato sales performance, customer behavior, restaurant performance, and geographic trends.</p></div>
+                            <div class="project-detail-block"><h4>Platform</h4><p>Power BI.</p></div>
+                            <div class="project-detail-block"><h4>Skills</h4><p>Power BI, Microsoft Excel, Power Query, and DAX.</p></div>
+                            <div class="project-detail-block"><h4>Insights</h4><ul><li>Explored monthly and seasonal changes in orders and revenue.</li><li>Compared restaurant and dish performance and mapped geographic sales patterns.</li><li>Reviewed customer segments and order metrics, including average order value and delivery time.</li></ul></div>
+                            <a class="project-detail-link" href="Assets/images/Gemini_Generated_Image_1oec481oec481oec.jpeg" target="_blank" rel="noopener noreferrer">Open dashboard preview <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </div>
+                    </template>
+                </article>
+                    <div class="project-details-display" id="project-details-row-4" role="region" aria-label="Project details" hidden></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section education" id="education">
+            <div class="section-heading split-heading">
+                <div><p class="section-kicker">04 / EDUCATION &amp; CERTIFICATIONS</p><h2>Continuous learning.</h2></div>
+            </div>
+            <div class="education-grid">
+                <article class="education-card">
+                    <p class="card-index">EDUCATION / 01</p>
+                    <div class="education-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+                    <h3>B.Tech in Computer Science and Engineering</h3>
+                    <p>Indian Institute of Information Technology (IIIT), RGUKT, RK Valley</p>
+                    <time>2020 – 2024</time>
+                </article>
+                <article class="education-card">
+                    <p class="card-index">CERTIFICATION / 01</p>
+                    <div class="education-icon"><i class="fa-solid fa-chart-simple" aria-hidden="true"></i></div>
+                    <h3>Data Visualization with Power BI</h3>
+                    <p>Tata Forage</p>
+                    <time>Certification</time>
+                </article>
+                <article class="education-card">
+                    <p class="card-index">CERTIFICATION / 02</p>
+                    <div class="education-icon"><i class="fa-brands fa-python" aria-hidden="true"></i></div>
+                    <h3>Data Analysis with Python</h3>
+                    <p>Coursera / IBM</p>
+                    <time>Certification</time>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <div class="contact-copy">
+                <div class="contact-identity">
+                    <img src="Assets/images/mygib.png" alt="Nikhil Gundluru">
+                    <span><strong>Nikhil Gundluru</strong><small>AI/ML Engineer · Bangalore, India</small></span>
+                </div>
+                <p class="section-kicker">05 / CONTACT</p>
+                <h2>Have a project in mind? <em>Let’s build it.</em></h2>
+                <p>I’m open to AI/ML engineering opportunities and ambitious data projects.</p>
+            </div>
+            <div class="contact-card">
+                <a href="mailto:nikhilgundluru349@gmail.com"><i class="fa-regular fa-envelope" aria-hidden="true"></i><span><small>Email</small>nikhilgundluru349@gmail.com</span></a>
+                <a href="tel:+917382218349"><i class="fa-solid fa-phone" aria-hidden="true"></i><span><small>Phone</small>+91 73822 18349</span></a>
+                <a href="https://www.linkedin.com/in/nikhil-gundluru-0b2554206/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i><span><small>LinkedIn</small>Nikhil Gundluru</span></a>
+                <a href="https://github.com/Nikhil2349" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span><small>GitHub</small>Nikhil2349</span></a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a class="brand footer-brand" href="#home"><span class="brand-mark">NG</span><span>Nikhil Gundluru</span></a>
+        <p>© 2026 Nikhil Gundluru. All rights reserved.</p>
+        <a class="back-top" href="#home" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+    </footer>
 
     <script src="Assets/script.js"></script>
 </body>
